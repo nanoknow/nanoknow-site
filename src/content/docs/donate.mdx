@@ -1,0 +1,54 @@
+---
+title: ""
+description: Support NanoKnow, a nonprofit helping academic nanofabrication facilities manage their data and share what they learn.
+template: splash
+head:
+  - tag: title
+    content: NanoKnow | Donate
+---
+
+import Section from "~/components/Section.astro";
+import Card from "~/components/user-components/NewCard.astro";
+import Grid from "~/components/user-components/Grid.astro";
+
+<Section title='<span style="color: var(--color-lightmode-primary);">Donate to NanoKnow<sup style="font-size: 0.5em; margin-left: 0.1em; vertical-align: super;">™</sup></span>' titleClass="text-7xl">
+
+<div style="margin-top: 2rem;"></div>
+
+<div class="prose dark:prose-invert max-w-3xl mx-auto text-lg" style="margin-bottom: 2rem; text-align: left;">
+
+NanoKnow helps academic nanofabrication facilities manage their data and share what they learn. We're building platforms that make process data, practical know-how, and training materials easier to find and use across facilities. Researchers can build on work from other labs, and students at every level can learn the practices behind that work.
+
+Your support is especially important while we're building NanoKnow. Donations help us develop these platforms, create teaching resources, and work directly with facility staff to document and share their expertise across the nanofabrication community.
+
+</div>
+
+<div style="text-align: center; margin: 2.5rem auto 4rem;">
+  <a href="https://donate.stripe.com/bJe3cv2DV2aL04Hehm0Jq00" target="_blank" rel="noopener" style="display: inline-block; background: var(--color-lightmode-primary); color: #fff; padding: 0.75rem 2rem; border-radius: 0.5rem; font-weight: 600; text-decoration: none; font-size: 1.1rem;">Make a donation</a>
+  <p style="margin-top: 0.75rem; font-size: 0.9rem; color: var(--sl-color-gray-3);">Secure checkout through Stripe opens in a new tab.</p>
+  <p style="margin-top: 0.5rem; font-size: 0.9rem; color: var(--sl-color-gray-3);">NanoKnow, Inc. is a 501(c)(3) nonprofit organization. Donations are tax-deductible to the extent allowed by law.</p>
+</div>
+
+</Section>
+
+<Section title='<span style="color: var(--color-lightmode-primary);">What Your Gift Supports</span>'>
+
+<Grid columns={3}>
+  <Card title="Shared Platforms" icon="laptop" iconColor="var(--color-lightmode-primary)" size="sm">
+    Building the tools that make process data, practical know-how, and training materials easier to find and use across facilities.
+  </Card>
+
+  <Card title="Teaching Resources" icon="open-book" iconColor="var(--color-primary)" size="sm">
+    Creating learning materials so students at every level can learn the practices behind nanofabrication work.
+  </Card>
+
+  <Card title="Facility Partnerships" icon="puzzle" iconColor="var(--color-lightmode-primary)" size="sm">
+    Working directly with facility staff to document their expertise and share it across the nanofabrication community.
+  </Card>
+</Grid>
+
+<div style="text-align: center; margin-top: 3rem;">
+  <a href="https://donate.stripe.com/bJe3cv2DV2aL04Hehm0Jq00" target="_blank" rel="noopener" style="display: inline-block; background: var(--color-lightmode-primary); color: #fff; padding: 0.75rem 2rem; border-radius: 0.5rem; font-weight: 600; text-decoration: none; font-size: 1.1rem;">Make a donation</a>
+</div>
+
+</Section>

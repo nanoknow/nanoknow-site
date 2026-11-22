@@ -25,6 +25,10 @@
       "url": "/get-involved/"
     },
     {
+      "name": "Donate",
+      "url": "/donate/"
+    },
+    {
       "name": "Blog",
       "url": "/blog/"
     }
