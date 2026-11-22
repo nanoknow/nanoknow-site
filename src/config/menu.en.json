@@ -11,12 +11,9 @@
     },
     {
       "name": "Facilities",
-      "url": "/participating-facilities/"
-    },
-    {
-      "name": "Resources",
       "hasChildren": true,
       "children": [
+        { "name": "Participating Facilities", "url": "/participating-facilities/" },
         { "name": "U.S. Facility List", "url": "/us-facilities/" }
       ]
     },
