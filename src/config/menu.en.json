@@ -75,6 +75,10 @@
         {
           "name": "Blog",
           "url": "/blog/"
+        },
+        {
+          "name": "Donate",
+          "url": "/donate/"
         }
       ]
     },
