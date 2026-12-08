@@ -4,14 +4,17 @@ interface Props {
   alt: string;
   href?: string;
   imageHeight?: number;
+  /** Wide logos are width-bound, so less side padding is what lets them grow. */
+  paddingInline?: string;
 }
 
-const { src, alt, href, imageHeight = 100 } = Astro.props;
+const { src, alt, href, imageHeight = 100, paddingInline } = Astro.props;
 const Tag = href ? "a" : "div";
 ---
 
 <Tag
   class="logo-card"
+  style={paddingInline ? `padding-inline: ${paddingInline}` : undefined}
   {...(href ? { href, target: "_blank", rel: "noopener noreferrer" } : {})}
 >
   <div class="logo-card__image-wrap" style={`height: ${imageHeight}px`}>
